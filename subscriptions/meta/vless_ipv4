@@ -23,16 +23,14 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [38]","type":"vless","server":"188.114.98.0","port":443,"uuid":"53bbdad4-2f4e-45db-8df4-fa491a6a7227","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"freeceshi6.frii.site","ws-opts":{"path":"/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560","headers":{"Host":"freeceshi6.frii.site"}}}
-  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [39]","type":"vless","server":"104.16.149.244","port":443,"uuid":"53bbdad4-2f4e-45db-8df4-fa491a6a7227","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"freeceshi6.frii.site","ws-opts":{"path":"/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET","headers":{"Host":"freeceshi6.frii.site"}}}
-  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [45]","type":"vless","server":"83.141.91.114","port":443,"uuid":"5c9c01b2-91dd-44d9-90de-318e9c94308d","tls":true,"network":"tcp","client-fingerprint":"edge","udp":true,"servername":"addons.mozilla.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o","short-id":"1ef51449"}}
-  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]","type":"vless","server":"147.45.61.144","port":443,"uuid":"04812b68-47ad-48ee-b96d-ab9127679634","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"s2.frenchymyrsep.click","flow":"xtls-rprx-vision","reality-opts":{"public-key":"tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs","short-id":"b725584749527b07"}}
-  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [47]","type":"vless","server":"45.9.190.245","port":443,"uuid":"a5b1d16b-719b-4bd6-9d7b-fe6d84607da9","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"fortuna.masynbazar.ru"}
-  - {"name":"🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"77.83.246.186","port":8443,"uuid":"b58564f3-bcc4-4af9-8a47-7ad8039cba93","tls":true,"network":"xhttp","client-fingerprint":null,"udp":true,"servername":"www.wp.pl","reality-opts":{"public-key":"YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0","short-id":"764410aa"}}
-  - {"name":"🇳🇿 NZ | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"202.37.33.80","port":443,"uuid":"53bbdad4-2f4e-45db-8df4-fa491a6a7227","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"freeceshi6.frii.site","ws-opts":{"path":"/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET","headers":{"Host":"freeceshi6.frii.site"}}}
-  - {"name":"🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"107.181.155.27","port":2020,"uuid":"cef83486-03f3-439c-b7d1-41342ca56045","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"app.stiga.com","reality-opts":{"public-key":"Yi-gnPXSPlKZ1CJMHjYweHtosyU_ZlW2d6iWjVmieC8","short-id":"8ccab9d5e561c34d"}}
-  - {"name":"Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"37.16.74.45","port":8443,"uuid":"b58564f3-bcc4-4af9-8a47-7ad8039cba93","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
-  - {"name":"🇰🇿 KZ | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"5.180.27.134","port":443,"uuid":"fa906181-5d9b-4ff6-8a81-e6148ce4ece7","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"kz.koteika3528.dev","flow":"xtls-rprx-vision","reality-opts":{"public-key":"qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0","short-id":"36f3c7"}}
+  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [36]","type":"vless","server":"72.57.78.170","port":443,"uuid":"30371d35-af2a-4ed4-a7c7-d45a03a37a4d","tls":true,"network":"xhttp","client-fingerprint":"firefox","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y","short-id":"fced7dc1d1f38b1e"}}
+  - {"name":"🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [37]","type":"vless","server":"54.37.136.194","port":2053,"uuid":"085537b0-9060-48a2-b6bc-4fe6ba71c802","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"www.apple.com","reality-opts":{"public-key":"pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8","short-id":"cc7bef2d25bcaed0"}}
+  - {"name":"🇨🇿 CZ | 🔒 VLESS | @NamiraConfigs [42]","type":"vless","server":"194.87.242.41","port":443,"uuid":"89f55644-6d2c-4e65-8cab-ff72f2d78746","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"stream.selectus.ru","flow":"xtls-rprx-vision","reality-opts":{"public-key":"ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU","short-id":"b0f839d2a5c7e146"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [43]","type":"vless","server":"31.76.45.163","port":443,"uuid":"fbc6b9d3-92fe-4937-9e73-5a9a75263a9c","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"dl-cdn.alpinelinux.org","reality-opts":{"public-key":"wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28"}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [44]","type":"vless","server":"104.17.70.206","port":8443,"uuid":"3692de53-42e6-4aed-a522-40ec355dcd2f","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"free.sahanwickramasinghe.com","ws-opts":{"path":"/?Telegram---@VPNine1---@VPNine1---@VPNine1---@VPNine1","headers":{"Host":"free.sahanwickramasinghe.com"}}}
+  - {"name":"🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [45]","type":"vless","server":"193.233.199.233","port":8443,"uuid":"aefad5ba-0f2f-4ff9-bbb6-33c3c954efce","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"gateway.icloud.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M","short-id":"5f72ca3cb6ccd3f7"}}
+  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"141.0.187.7","port":11443,"uuid":"df198807-16c0-4ad9-b6e5-db6e97f42b03","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"141.0.187.6","flow":"xtls-rprx-vision","reality-opts":{"public-key":"945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg","short-id":"21bb339df984afbd"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"179.254.166.8","port":443,"uuid":"ae63fc82-33cf-4e57-abf1-431067ee54ff","tls":true,"network":"grpc","client-fingerprint":"chrome","udp":true,"servername":"rankbackoff.cleanfoodshop.org","grpc-opts":{"grpc-service-name":"/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -46,16 +44,14 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [38]'
-      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [39]'
-      - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [45]'
-      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]'
-      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [47]'
-      - '🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [48]'
-      - '🇳🇿 NZ | 🔒 VLESS | @NamiraConfigs [49]'
-      - '🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [50]'
-      - 'Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]'
-      - '🇰🇿 KZ | 🔒 VLESS | @NamiraConfigs [52]'
+      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [36]'
+      - '🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [37]'
+      - '🇨🇿 CZ | 🔒 VLESS | @NamiraConfigs [42]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [43]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [44]'
+      - '🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [45]'
+      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]'
 
   - name: 🌍 Global Media
     type: select

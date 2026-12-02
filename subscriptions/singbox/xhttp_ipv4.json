@@ -92,9 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [47]",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [48]",
-                "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [36]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -105,9 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [47]",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [48]",
-                "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [36]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -194,54 +190,27 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [47]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [36]",
             "type": "vless",
-            "server": "45.9.190.245",
+            "server": "72.57.78.170",
             "server_port": 443,
-            "uuid": "a5b1d16b-719b-4bd6-9d7b-fe6d84607da9",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "fortuna.masynbazar.ru",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            }
-        },
-        {
-            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [48]",
-            "type": "vless",
-            "server": "77.83.246.186",
-            "server_port": 8443,
-            "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
+            "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.wp.pl",
+                "server_name": "www.samsung.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "YAxh7v14w1gRRXzZvTc-T3ESfrWLVOWgsCtEmKOL4x0",
-                    "short_id": "764410aa"
+                    "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+                    "short_id": "fced7dc1d1f38b1e"
                 }
             }
-        },
-        {
-            "tag": "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]",
-            "type": "vless",
-            "server": "37.16.74.45",
-            "server_port": 8443,
-            "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
-            "flow": "",
-            "packet_encoding": "xudp"
         }
     ],
     "route": {
