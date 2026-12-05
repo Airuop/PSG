@@ -80,11 +80,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [37]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [46]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -95,11 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [37]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [46]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,123 +184,18 @@
             }
         },
         {
-            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [37]",
-            "type": "vless",
-            "server": "3e20f9103865.xirzema.ir",
-            "server_port": 443,
-            "uuid": "b2de1383-8852-4dbf-a78a-c046ad4636aa",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "dl.google.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "IkmVj-WhZF3HhR2LyvQV_Kfsd0GrUsXUxwV13OIruUw",
-                    "short_id": "4a7f1eab7ae636eb"
-                }
-            }
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "250c37c22b5647f5a2b3f6d9709f93b7"
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
-            "type": "vless",
-            "server": "5e20f9103865.xirzema.ir",
-            "server_port": 16400,
-            "uuid": "8fc082ef-787a-4413-9052-35f69f40a325",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.hexogate.net",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k",
-                    "short_id": "4929945ae38b7ded"
-                }
-            }
-        },
-        {
-            "tag": "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [46]",
-            "type": "vless",
-            "server": "es.vilarisvpn.com",
-            "server_port": 443,
-            "uuid": "9b02fc4a-f9c1-4012-bb20-fff18b41ccea",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "es.vilarisvpn.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "c316piyXrzqkE8pyYJ53-b7aCOD6jCntt2-My8EqXAE",
-                    "short_id": "f5156a058584490a"
-                }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "GunService"
-            }
-        },
-        {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-            "type": "vless",
-            "server": "5e20f9103865.xirzema.ir",
-            "server_port": 3081,
-            "uuid": "8fc082ef-787a-4413-9052-35f69f40a325",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "developer.nvidia.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k",
-                    "short_id": "6ef50b876ee477a1"
-                }
-            }
-        },
-        {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
-            "type": "vless",
-            "server": "5e20f9103865.xirzema.ir",
-            "server_port": 3081,
-            "uuid": "8fc082ef-787a-4413-9052-35f69f40a325",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "connect.microsoft.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k",
-                    "short_id": "18a7a405d1ea5ecc"
-                }
-            }
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "02c250244baa4ca08bbc1d5616a28f89"
         }
     ],
     "route": {
