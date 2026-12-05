@@ -92,8 +92,11 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [37]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [46]",
                 "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +107,11 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [37]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [46]",
                 "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,39 +198,16 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
+            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [37]",
             "type": "vless",
-            "server": "qzxvplrtbn.proxyaether.online",
-            "server_port": 8443,
-            "uuid": "5acc5c59-05c7-4416-b79e-88f36e14ea79",
+            "server": "3e20f9103865.xirzema.ir",
+            "server_port": 443,
+            "uuid": "b2de1383-8852-4dbf-a78a-c046ad4636aa",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "kiks.yandex.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "fF67iKHu3Lji8KHktHOZvd6Rr45Fl0m3vay7y8Atlxg",
-                    "short_id": ""
-                }
-            }
-        },
-        {
-            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [51]",
-            "type": "vless",
-            "server": "panel.jeprost.ir",
-            "server_port": 2083,
-            "uuid": "4f4d7b01-0768-496b-a1a8-47fc29e9f04c",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.samsung.com",
+                "server_name": "dl.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -232,8 +215,104 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
-                    "short_id": "3c2fde51018877"
+                    "public_key": "IkmVj-WhZF3HhR2LyvQV_Kfsd0GrUsXUxwV13OIruUw",
+                    "short_id": "4a7f1eab7ae636eb"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+            "type": "vless",
+            "server": "5e20f9103865.xirzema.ir",
+            "server_port": 16400,
+            "uuid": "8fc082ef-787a-4413-9052-35f69f40a325",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.hexogate.net",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k",
+                    "short_id": "4929945ae38b7ded"
+                }
+            }
+        },
+        {
+            "tag": "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [46]",
+            "type": "vless",
+            "server": "es.vilarisvpn.com",
+            "server_port": 443,
+            "uuid": "9b02fc4a-f9c1-4012-bb20-fff18b41ccea",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "es.vilarisvpn.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "c316piyXrzqkE8pyYJ53-b7aCOD6jCntt2-My8EqXAE",
+                    "short_id": "f5156a058584490a"
+                }
+            },
+            "transport": {
+                "type": "grpc",
+                "service_name": "GunService"
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
+            "type": "vless",
+            "server": "5e20f9103865.xirzema.ir",
+            "server_port": 3081,
+            "uuid": "8fc082ef-787a-4413-9052-35f69f40a325",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "developer.nvidia.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k",
+                    "short_id": "6ef50b876ee477a1"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
+            "type": "vless",
+            "server": "5e20f9103865.xirzema.ir",
+            "server_port": 3081,
+            "uuid": "8fc082ef-787a-4413-9052-35f69f40a325",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "connect.microsoft.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k",
+                    "short_id": "18a7a405d1ea5ecc"
                 }
             }
         }
