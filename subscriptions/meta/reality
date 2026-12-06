@@ -23,7 +23,9 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"45.90.99.86","port":443,"uuid":"e5827b6d-aa77-4ab8-a670-24193cfd1ec5","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"playza-app.com","reality-opts":{"public-key":"K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"155.117.13.144","port":24151,"uuid":"83853b20-ac56-4bd1-8552-0143ce4b8889","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"z-dDTuMMLpR7eEdnOzDEA0mDarn_WsRT474cUD2V_Q0","short-id":"76f7a672c49f5538"}}
+  - {"name":"🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"assets.feydooomain.ir","port":8080,"uuid":"2b8579dd-2144-481d-aa25-df5522b51b74","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"graphs.4cdn.de","reality-opts":{"public-key":"8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s","short-id":"a5aad528f5974b4f"}}
+  - {"name":"🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"assets.feydooomain.ir","port":8080,"uuid":"2b8579dd-2144-481d-aa25-df5522b51b74","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"graphs.4cdn.de","reality-opts":{"public-key":"8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s","short-id":"a5aad528f5974b4f"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,6 +40,8 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]'
+      - '🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]'
+      - '🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]'
 
   - name: 🌍 Global Media
     type: select

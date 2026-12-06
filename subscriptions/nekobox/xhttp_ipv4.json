@@ -80,7 +80,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [43]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [43]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [43]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [43]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,16 +184,39 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [43]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
             "type": "vless",
-            "server": "104.19.138.197",
-            "server_port": 2087,
-            "uuid": "b417f899-6059-480b-b2df-4fa1d191d54e",
+            "server": "155.117.13.144",
+            "server_port": 24151,
+            "uuid": "83853b20-ac56-4bd1-8552-0143ce4b8889",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "z-dDTuMMLpR7eEdnOzDEA0mDarn_WsRT474cUD2V_Q0",
+                    "short_id": "76f7a672c49f5538"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [43]",
+            "type": "vless",
+            "server": "201.10.72.67",
+            "server_port": 8443,
+            "uuid": "7df34350-ff59-41a2-a5b4-cb6d335f7c0d",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "dash.neexbyte.ir",
+                "server_name": "mama1455.baklajann.ru",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
