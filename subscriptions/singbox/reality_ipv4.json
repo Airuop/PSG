@@ -92,7 +92,10 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [39]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +106,10 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [39]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,16 +196,16 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [39]",
             "type": "vless",
-            "server": "155.117.13.144",
-            "server_port": 24151,
-            "uuid": "83853b20-ac56-4bd1-8552-0143ce4b8889",
+            "server": "23.109.214.189",
+            "server_port": 25572,
+            "uuid": "d2c5f51e-4e48-4ca7-b2bc-27b2f6838f72",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "stg-eu-images.shop.samsung.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -207,8 +213,77 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "z-dDTuMMLpR7eEdnOzDEA0mDarn_WsRT474cUD2V_Q0",
-                    "short_id": "76f7a672c49f5538"
+                    "public_key": "Sv2pChMlTIyQbl545o64l0sT8_7tIIIqa8gznCKeVX4",
+                    "short_id": "f073"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+            "type": "vless",
+            "server": "5.230.71.101",
+            "server_port": 443,
+            "uuid": "05170cd7-ca81-4da9-b55c-95ba9181dfaf",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "share.cdek-network.org",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "WWsEz9NHXEo6NcU6BSThXg6N3uQv_YDbxJhYXuxiKTY",
+                    "short_id": "5bc1fc8e9af97d73"
+                }
+            }
+        },
+        {
+            "tag": "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [48]",
+            "type": "vless",
+            "server": "45.141.148.11",
+            "server_port": 443,
+            "uuid": "38b3f046-ceb7-4cee-ab25-ac3ce731cd57",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "hbod5f4b0js.vortenix-data59.cfd",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA",
+                    "short_id": ""
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
+            "type": "vless",
+            "server": "147.45.210.139",
+            "server_port": 443,
+            "uuid": "8bc569d4-ecad-4e0a-adda-4aabf731e1b0",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "dl-cdn.alpinelinux.org",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28",
+                    "short_id": ""
                 }
             }
         }

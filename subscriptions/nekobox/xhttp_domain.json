@@ -80,8 +80,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [45]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -92,8 +91,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [45]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -184,16 +182,16 @@
             }
         },
         {
-            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [45]",
             "type": "vless",
-            "server": "assets.feydooomain.ir",
-            "server_port": 8080,
-            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
+            "server": "panel.jorvexo.ir",
+            "server_port": 1152,
+            "uuid": "ab0aa0eb-f0a0-421f-a532-8e9f4ad10db2",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "graphs.4cdn.de",
+                "server_name": "in.tradingview.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -201,31 +199,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
-                    "short_id": "a5aad528f5974b4f"
-                }
-            }
-        },
-        {
-            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]",
-            "type": "vless",
-            "server": "assets.feydooomain.ir",
-            "server_port": 8080,
-            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "graphs.4cdn.de",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
-                    "short_id": "a5aad528f5974b4f"
+                    "public_key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE",
+                    "short_id": "ead6bdba606219a2"
                 }
             }
         }
