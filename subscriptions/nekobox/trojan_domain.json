@@ -80,7 +80,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [39]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [47]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +91,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [39]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [47]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,27 +182,11 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [39]",
-            "type": "vless",
-            "server": "23.109.214.189",
-            "server_port": 25572,
-            "uuid": "d2c5f51e-4e48-4ca7-b2bc-27b2f6838f72",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "stg-eu-images.shop.samsung.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "Sv2pChMlTIyQbl545o64l0sT8_7tIIIqa8gznCKeVX4",
-                    "short_id": "f073"
-                }
-            }
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [47]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "c66e6d64fb374775a155f29f6c883f7a"
         }
     ],
     "route": {
