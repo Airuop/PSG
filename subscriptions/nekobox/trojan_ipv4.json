@@ -80,8 +80,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 TROJAN | @NamiraConfigs [40]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
+                "🇫🇮 FI | 🔒 TROJAN | @NamiraConfigs [43]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -92,8 +91,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 TROJAN | @NamiraConfigs [40]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
+                "🇫🇮 FI | 🔒 TROJAN | @NamiraConfigs [43]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -184,14 +182,14 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 TROJAN | @NamiraConfigs [40]",
+            "tag": "🇫🇮 FI | 🔒 TROJAN | @NamiraConfigs [43]",
             "type": "trojan",
-            "server": "177.202.92.11",
+            "server": "5.222.50.86",
             "server_port": 443,
-            "password": "M8Y-wBehs9poN-tL7BZyjntoarpZWHfW",
+            "password": "ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs",
             "tls": {
                 "enabled": true,
-                "server_name": "nltroja1.cryposikel.ru",
+                "server_name": "5.222.50.86",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -200,25 +198,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/trojan",
+                "path": "/connect/c793b4d749868ce5ebc23da06570f20e",
                 "headers": {
-                    "Host": "nltroja1.cryposikel.ru"
-                }
-            }
-        },
-        {
-            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]",
-            "type": "trojan",
-            "server": "136.176.67.243",
-            "server_port": 8443,
-            "password": "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV",
-            "tls": {
-                "enabled": true,
-                "server_name": "fr.pipewer.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
+                    "Host": "5.222.50.86"
                 }
             }
         }

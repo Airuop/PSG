@@ -80,8 +80,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [39]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [42]",
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [48]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -92,8 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [39]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [42]",
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [48]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -184,39 +184,39 @@
             }
         },
         {
-            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [39]",
+            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [42]",
             "type": "vless",
-            "server": "31.41.33.133",
+            "server": "85.137.249.92",
             "server_port": 443,
-            "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
+            "uuid": "a4b069f8-c87a-424a-a196-46743963f06c",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "al.cloudload.org",
+                "server_name": "big2.monitoring-msk.ru",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "safari"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "eGTUZ3Yldc4A80oyCXEM0V5kULFUwM2NNF9QhDP4DSw",
-                    "short_id": "a1ab5a56bcca12"
+                    "public_key": "8ySyDJeaCzaicFw-as_ifI-bIwhtZVW4s9GWPmkg_DQ",
+                    "short_id": ""
                 }
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [48]",
             "type": "vless",
-            "server": "91.98.97.148",
-            "server_port": 2087,
-            "uuid": "d71b3ba3-84ad-0003-9716-6c3177f55141",
-            "flow": "xtls-rprx-vision",
+            "server": "31.76.30.253",
+            "server_port": 8010,
+            "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "bb8db976651fd4c0.freeino.ir",
+                "server_name": "fi2.detectivegame.world",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
