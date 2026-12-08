@@ -23,8 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [41]","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"ac34c2598cf7447587ed910a080d27df","skip-cert-verify":false}
-  - {"name":"🇫🇮 FI | 🔒 TROJAN | @NamiraConfigs [43]","type":"trojan","server":"5.222.50.86","port":443,"password":"ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs","skip-cert-verify":false}
+  - {"name":"🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [41]","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"6e104a982b844d0f9ccfe64ffb6b3388","skip-cert-verify":false}
+  - {"name":"🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [46]","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"e14deb328895445a92cb09df7c353df1","skip-cert-verify":false}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,7 +39,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [41]'
-      - '🇫🇮 FI | 🔒 TROJAN | @NamiraConfigs [43]'
+      - '🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [46]'
 
   - name: 🌍 Global Media
     type: select

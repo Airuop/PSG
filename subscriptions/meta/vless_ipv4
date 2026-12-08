@@ -23,8 +23,14 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [42]","type":"vless","server":"85.137.249.92","port":443,"uuid":"a4b069f8-c87a-424a-a196-46743963f06c","tls":true,"network":"xhttp","client-fingerprint":"firefox","udp":true,"servername":"big2.monitoring-msk.ru","reality-opts":{"public-key":"8ySyDJeaCzaicFw-as_ifI-bIwhtZVW4s9GWPmkg_DQ"}}
-  - {"name":"🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"31.76.30.253","port":8010,"uuid":"43875cea-4940-4e9c-8362-b3858171968f","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"fi2.detectivegame.world"}
+  - {"name":"🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"176.117.107.240","port":443,"uuid":"4a445a2f-45e1-4549-87cd-86f8aab4641e","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"beta.www.cloudflare.com","reality-opts":{"public-key":"O5ZXoHwWy6h72ISX4wjKNUjBGcgC2_FPYlW7kUEHZAo","short-id":"785cb804741f"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [42]","type":"vless","server":"212.80.221.85","port":9015,"uuid":"67333e70-6dec-4a66-ae01-37d951dfbc81","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"play.google.com","reality-opts":{"public-key":"mz5lSUWV-B9o6uQn796CdJlgnbXAVIui0h5YN4PSuBA","short-id":"8826b7cfac14b331"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [47]","type":"vless","server":"31.76.54.48","port":8443,"uuid":"2c11e026-9a44-47f4-9232-712c7a5288ce","tls":true,"network":"grpc","client-fingerprint":"firefox","udp":true,"servername":"api-7j335.tokmods.top","grpc-opts":{"grpc-service-name":"telemetry.v1.IngestService/StreamEvents"},"reality-opts":{"public-key":"jp88R_lXu66nVjgq_T9sJxRsOw8q5gi9Fooi7JzW-04","short-id":"4a5338f3"}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"104.20.26.192","port":2053,"uuid":"aa94bcb0-2c60-4f33-8f28-d884f80d7ea0","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"raYan13-q7QMnvs8-v2.raYAn-13.woRKers.deV","ws-opts":{"path":"/","headers":{"Host":"104.20.26.192"}}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"81.90.25.216","port":443,"uuid":"cf4bb54a-7b88-4edf-962b-8068c7ecfffa","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"gm2.cdnbeelinebp.space","flow":"xtls-rprx-vision","reality-opts":{"public-key":"Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY","short-id":"072e288e84e5dd58"}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"104.18.29.234","port":2053,"uuid":"1cf2ec68-dd79-42cc-8653-55b3f01d93e6","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"CHv0KmdVvU212fpi.lY2csGm78H.woRKErS.Dev","ws-opts":{"path":"/","headers":{"Host":"104.18.29.234"}}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"212.80.221.85","port":2083,"uuid":"67333e70-6dec-4a66-ae01-37d951dfbc81","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"play.google.com","reality-opts":{"public-key":"34LGZRaXmTZ60EBrxDOjXG5yiisKpgmcsuBV3aEWqUc","short-id":"1f3760e88518b10f"}}
+  - {"name":"🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [53]","type":"vless","server":"91.107.255.79","port":8443,"uuid":"bd43a9d1-a427-4359-845e-644e41f726b2","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true,"flow":"xtls-rprx-vision"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +44,14 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [42]'
-      - '🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [48]'
+      - '🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [40]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [42]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [47]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [49]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [52]'
+      - '🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [53]'
 
   - name: 🌍 Global Media
     type: select
