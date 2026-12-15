@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [37]","type":"vless","server":"212.80.221.206","port":3939,"uuid":"df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"ai.android","flow":"xtls-rprx-vision","reality-opts":{"public-key":"dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA","short-id":"d9a2600fdecd7be2"}}
+  - {"name":"🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [42]","type":"vless","server":"185.215.247.18","port":443,"uuid":"8f9c2d4e-7a1b-4c3d-9e5f-1a2b3c4d5e6f","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.microsoft.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"274W8TPeKiNYp5iDMqHIR5IdXJptktrQ4zRLe-4oykE","short-id":"abb3ab33"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]","type":"vless","server":"45.131.65.250","port":443,"uuid":"3a308c69-233d-4f01-95cb-e9a3e394ee5f","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"modx-au.bachidze.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [37]'
+      - '🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [42]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]'
 
   - name: 🌍 Global Media
     type: select
