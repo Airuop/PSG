@@ -92,7 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [51]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [51]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,27 +190,11 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 TROJAN | @NamiraConfigs [51]",
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]",
             "type": "trojan",
-            "server": "104.18.43.174",
-            "server_port": 443,
-            "password": "xhl549341",
-            "tls": {
-                "enabled": true,
-                "server_name": "tro.baiyi.cloudns.org",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "tro.baiyi.cloudns.org"
-                }
-            }
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "2bc91196d1b04f1594346523d6ff4c75"
         }
     ],
     "route": {

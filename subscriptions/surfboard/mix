@@ -9,12 +9,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🚩 CF | 🔒 TROJAN | @NamiraConfigs [51] = trojan, 104.18.43.174, 443, password = xhl549341, skip-cert-verify = false
+🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42] = trojan, panel.jeprost.ir, 2097, password = 2bc91196d1b04f1594346523d6ff4c75, skip-cert-verify = false
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🚩 CF | 🔒 TROJAN | @NamiraConfigs [51]
-PSG-AUTO = url-test, 🚩 CF | 🔒 TROJAN | @NamiraConfigs [51]
-PSG-FALLBACK = fallback, 🚩 CF | 🔒 TROJAN | @NamiraConfigs [51]
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]
+PSG-AUTO = url-test, 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]
+PSG-FALLBACK = fallback, 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]
 
 [Rule]
 GEOIP,IR,DIRECT

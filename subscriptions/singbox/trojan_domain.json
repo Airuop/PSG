@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgWEhUVFBfRE9NQUlO
+//profile-title: base64:UFNHIHwgVFJPSkFOX0RPTUFJTg==
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,7 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,27 +190,11 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-            "type": "vless",
-            "server": "xray2.rocket-x0net.com",
-            "server_port": 37225,
-            "uuid": "322aed00-af0a-4598-aa7b-eb856dbb80f3",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "weatherunderground.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "49zu90bynSWP6ohnET3OqWVkTwlZx7KoyzTEHj8C7mM",
-                    "short_id": "6516095861"
-                }
-            }
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "2bc91196d1b04f1594346523d6ff4c75"
         }
     ],
     "route": {
