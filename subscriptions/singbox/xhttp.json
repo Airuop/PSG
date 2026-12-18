@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgVFJPSkFO
+//profile-title: base64:UFNHIHwgWEhUVFA=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,7 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
+                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [46]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
+                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [46]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,11 +190,22 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]",
-            "type": "trojan",
-            "server": "panel.jeprost.ir",
-            "server_port": 2097,
-            "password": "2bc91196d1b04f1594346523d6ff4c75"
+            "tag": "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [46]",
+            "type": "vless",
+            "server": "iipcld5.kingmna.com",
+            "server_port": 443,
+            "uuid": "50fe497b-27b8-4fa9-9275-de4bfd94da55",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "nethrlnd-orng-hi-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
         }
     ],
     "route": {
