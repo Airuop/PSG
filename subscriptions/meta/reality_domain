@@ -23,11 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [46]","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"dee83f9e-c621-4e2b-9222-4aa3ee3013b4","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"5a2cdd"}}
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"dl4.viramiss.ir","port":8080,"uuid":"96f3918d-3e2d-4cc6-ae60-067348d6a880","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"play.google.com","reality-opts":{"public-key":"OldFNzXLyryYy9IR_Eh6lKeKN15Socot16gMWVaA9U0","short-id":"a3d8fe580e902db4"}}
-  - {"name":"🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"m2.djidji.trade","port":7443,"uuid":"2967adb0-48d0-4e9d-b249-f907acc8fdb0","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"b141.djidji.trade","reality-opts":{"public-key":"zeWWyOZVP7vDeVwuZgkO5jYHAILqSio7mkzn4YABjCs","short-id":"e31a74430003d4e5"}}
-  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"bank.mobile-signal.sbs","port":8088,"uuid":"8eb4324a-1469-41ba-8528-a710e6531a8b","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.google.com","reality-opts":{"public-key":"3VyZ7Ay2-vUqIS3wZG0lYt3RAIHyMdyTIyDDZgcutkg","short-id":"873e6ff12cdbcefd"}}
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"shopm.mobile-signal.sbs","port":2021,"uuid":"8eb4324a-1469-41ba-8528-a710e6531a8b","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.google.com","reality-opts":{"public-key":"SaAd3Oi1GIqXWBBP8BkLwfvLLjEMOzrXxKvfMDTv0So","short-id":"a6dcac6ca821f5e3"}}
+  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"foriran.captain-na.com","port":49448,"uuid":"0aee6f21-b9cc-47e4-a447-c83d0976d57c","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY","short-id":"896ca4"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -41,11 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [46]'
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]'
-      - '🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]'
-      - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]'
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]'
 
   - name: 🌍 Global Media
     type: select

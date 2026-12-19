@@ -23,9 +23,11 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [39]","type":"vless","server":"206.1.100.110","port":5000,"uuid":"de7200db-ea65-48f5-b940-ee5925411846","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"92.246.136.21","port":4443,"uuid":"8182a5f5-f32c-47de-ac38-010e8681d7cb","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"api-maps.yandex.ru","flow":"xtls-rprx-vision","reality-opts":{"public-key":"uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE","short-id":"3f645109a2aeec5c"}}
-  - {"name":"🇧🇪 BE | 🔒 VLESS | @NamiraConfigs [41]","type":"vless","server":"82.152.192.216","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"143.246.202.102","port":8010,"uuid":"43875cea-4940-4e9c-8362-b3858171968f","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"ch2.skskks.top"}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [43]","type":"vless","server":"104.25.140.242","port":443,"uuid":"ccf77c73-e06f-4bca-8fa7-08806ada8360","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev","ws-opts":{"path":"/ef76a487a3a6a1fb?ed=2560","headers":{"Host":"micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [46]","type":"vless","server":"104.18.41.157","port":443,"uuid":"13a35482-25e7-4939-831f-4fb3b70c493a","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"jghj-4yv.pages.dev","ws-opts":{"path":"/novels/stars/star/proxyip=ProxyIP.US.CMLiussss.net","headers":{"Host":"jghj-4yv.pages.dev"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"104.18.35.86","port":2083,"uuid":"a1de0630-5786-48a0-84f6-dc6f2de10d6d","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vlsovip.1d.mom","ws-opts":{"path":"/fp=unsafefp=chromefp=chrome","headers":{"Host":"vlsovip.1d.mom"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [53]","type":"vless","server":"104.17.167.185","port":2083,"uuid":"7b102311-43fd-4e8f-877e-8090623c101d","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp21.cc.cd","ws-opts":{"path":"/","headers":{"Host":"vp21.cc.cd"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,9 +41,11 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [39]'
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]'
-      - '🇧🇪 BE | 🔒 VLESS | @NamiraConfigs [41]'
+      - '🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [40]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [43]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [46]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [50]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [53]'
 
   - name: 🌍 Global Media
     type: select
