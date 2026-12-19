@@ -23,11 +23,11 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [43]","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"2d5f9e85-64df-42f3-9f5e-ef094c414b19","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"c1"}}
-  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [44]","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"8d237a89-0721-4289-8bbc-2427a9398442","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"f2bba7dc63ccbfee"}}
-  - {"name":"🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [45]","type":"vless","server":"f0d6a8t.fi11.hopnode.icu","port":443,"uuid":"e21179eb-07f0-4ca9-85ad-85abb02f5275","tls":true,"network":"raw","client-fingerprint":"chrome","udp":true,"servername":"f0d6a8t.fi11.hopnode.icu","flow":"xtls-rprx-vision","reality-opts":{"public-key":"pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs","short-id":"e4df9a46ae4246b7"}}
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [47]","type":"vless","server":"panel.jorvexo.ir","port":1152,"uuid":"96e699ab-e3da-4981-a99a-1aea9bd1d4e4","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"in.tradingview.com","reality-opts":{"public-key":"Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE","short-id":"ead6bdba606219a2"}}
-  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"324f392f-c89b-4a46-bf3e-3be1dc9901a9","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"f2bba7dc63ccbfee"}}
+  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [46]","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"dee83f9e-c621-4e2b-9222-4aa3ee3013b4","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"5a2cdd"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"dl4.viramiss.ir","port":8080,"uuid":"96f3918d-3e2d-4cc6-ae60-067348d6a880","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"play.google.com","reality-opts":{"public-key":"OldFNzXLyryYy9IR_Eh6lKeKN15Socot16gMWVaA9U0","short-id":"a3d8fe580e902db4"}}
+  - {"name":"🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"m2.djidji.trade","port":7443,"uuid":"2967adb0-48d0-4e9d-b249-f907acc8fdb0","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"b141.djidji.trade","reality-opts":{"public-key":"zeWWyOZVP7vDeVwuZgkO5jYHAILqSio7mkzn4YABjCs","short-id":"e31a74430003d4e5"}}
+  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"bank.mobile-signal.sbs","port":8088,"uuid":"8eb4324a-1469-41ba-8528-a710e6531a8b","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.google.com","reality-opts":{"public-key":"3VyZ7Ay2-vUqIS3wZG0lYt3RAIHyMdyTIyDDZgcutkg","short-id":"873e6ff12cdbcefd"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"shopm.mobile-signal.sbs","port":2021,"uuid":"8eb4324a-1469-41ba-8528-a710e6531a8b","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.google.com","reality-opts":{"public-key":"SaAd3Oi1GIqXWBBP8BkLwfvLLjEMOzrXxKvfMDTv0So","short-id":"a6dcac6ca821f5e3"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -41,11 +41,11 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [43]'
-      - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [44]'
-      - '🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [45]'
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [47]'
+      - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [46]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]'
+      - '🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]'
       - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]'
 
   - name: 🌍 Global Media
     type: select
