@@ -80,7 +80,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [40]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +91,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [40]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,22 +182,11 @@
             }
         },
         {
-            "tag": "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [40]",
-            "type": "vless",
-            "server": "143.246.202.102",
-            "server_port": 8010,
-            "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "ch2.skskks.top",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            }
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "11db5e3b2c07473e989a8443d2dcab0e"
         }
     ],
     "route": {
