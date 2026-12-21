@@ -23,18 +23,18 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [36]","type":"vless","server":"n1.drive-host.uk","port":8443,"uuid":"4af5257e-c8ba-4b81-a700-4af21c503593","tls":true,"network":"xhttp","client-fingerprint":"qq","udp":true,"servername":"n1.drive-host.uk","reality-opts":{"public-key":"qTfZpilVyQrFDIgxmEsd18Ph3c_-8O-R_af4o_WQ_Tg","short-id":"f74c6a18133e2e72"}}
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [38]","type":"vless","server":"tk.zefqur.ir","port":443,"uuid":"4869bd92-2751-4a57-b62a-0bc94e9ffc93","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"opensuse.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"ni6sutvzWXSHfCN4Lmyr-NLxpbizSjSgpblL5wWKUgQ","short-id":"3b442d7a1bd5223c"}}
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]","type":"vless","server":"afshin.daltoonserver.ir","port":330,"uuid":"e78edf05-bd16-4f18-8cb8-2046866bc2e1","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"updates.cdn-apple.com","reality-opts":{"public-key":"x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg","short-id":"847022334de869"}}
-  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"ba59b8x.nl26.hopnode.icu","port":443,"uuid":"1921f41b-3860-4a73-93c1-2d89e7b44b0b","tls":true,"network":"xhttp","client-fingerprint":"firefox","udp":true,"servername":"ba59b8x.nl26.hopnode.icu","reality-opts":{"public-key":"9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18","short-id":"316b961d2852d759"}}
-  - {"name":"🇦🇹 AT | 🔒 VLESS | @NamiraConfigs [42]","type":"vless","server":"82.110.60.106","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇪🇸 ES | 🔒 VLESS | @NamiraConfigs [43]","type":"vless","server":"93.177.115.25","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [44]","type":"vless","server":"ger5-web.onlineblog.ir","port":40018,"uuid":"9d2a0f2e-f021-47da-b5ed-f64ad241c06f","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
-  - {"name":"🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [45]","type":"vless","server":"validate.m2ip-video.cloud","port":8443,"uuid":"6cf515e7-098e-4846-a013-de52d15bcd8f","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"peplow-labs.info","flow":"xtls-rprx-vision","reality-opts":{"public-key":"cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg","short-id":"3f8ad1"}}
-  - {"name":"🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [46]","type":"vless","server":"81.22.36.7","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"saas.sin.fan","port":443,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp22.1145678.xyz","ws-opts":{"path":"/m/club/seasons","headers":{"Host":"vp22.1145678.xyz"}}}
-  - {"name":"🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"185.164.175.52","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"185.164.175.115","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [38]","type":"vless","server":"leviko-it3944.shopingggg.ir","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [39]","type":"vless","server":"tr.subscriptionservice.ir","port":8443,"uuid":"1a7f0bc2-ffcd-4782-b340-d8495ebd9544","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
+  - {"name":"🇺🇸 US | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"185.155.103.207","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [42]","type":"vless","server":"reed53.maniu3efi.ir","port":443,"uuid":"fd4623d9-b254-401a-94fd-cc7fc70e6de1","tls":true,"network":"grpc","client-fingerprint":"chrome","udp":true,"servername":"reed53.maniu3efi.ir","grpc-opts":{"grpc-service-name":"IInUubCvXtnKulf8C74hkxEBSNk"}}
+  - {"name":"🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [43]","type":"vless","server":"leviko-it4516.shopingggg.ir","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [44]","type":"vless","server":"ona.cryo-networks.com","port":443,"uuid":"4daa93ef-a99d-4965-af8c-adaa39602390","tls":true,"network":"tcp","client-fingerprint":"edge","udp":true,"servername":"graphs.4cdn.de","flow":"xtls-rprx-vision","reality-opts":{"public-key":"tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc","short-id":"eb11f7630faaaf60"}}
+  - {"name":"🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [45]","type":"vless","server":"trn19.mobileemdad.top","port":443,"uuid":"4daa93ef-a99d-4965-af8c-adaa39602390","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"delivery.mp.microsoft.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ","short-id":"e8f4426268c05621"}}
+  - {"name":"🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"frank20.zarghamweb.ir","port":53999,"uuid":"c1cdbb54-4633-415b-80f3-88f9bae2316a","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"pasar.zarghamweb.ir","flow":"xtls-rprx-vision"}
+  - {"name":"🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"flint27.manidex.com","port":443,"uuid":"5eb8511d-5dd2-4a1d-9657-8ee150da6607","tls":true,"network":"grpc","client-fingerprint":"chrome","udp":true,"servername":"google.com","grpc-opts":{"grpc-service-name":"PR51bicuKiLZxHjmpooQUGfP"},"reality-opts":{"public-key":"WreHp6wmUl1mihKBQlf0hT0cSe9byZYj7FfoEqPrXiA","short-id":"b38a28"}}
+  - {"name":"🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]","type":"vless","server":"Pasarguard.panelstan.ir","port":8080,"uuid":"9fffa9df-ac75-4a15-be1e-fbd07b2d8506","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
+  - {"name":"🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"nl1.nllnroute.xyz","port":444,"uuid":"fa22ee22-8b3a-46c5-82fe-19663b011fab","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"5tVqCHMLvCTGZ_rw01CjvnSFkiKpzX4yWDJB20F99xc","short-id":"e53438b61c922d66"}}
+  - {"name":"🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]","type":"vless","server":"bgs1.PRinT88.iR","port":80,"uuid":"9894d082-08ec-4689-a0ad-4922dfc82d49","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -48,18 +48,18 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [36]'
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [38]'
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]'
-      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]'
-      - '🇦🇹 AT | 🔒 VLESS | @NamiraConfigs [42]'
-      - '🇪🇸 ES | 🔒 VLESS | @NamiraConfigs [43]'
-      - '🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [44]'
-      - '🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [45]'
-      - '🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [46]'
-      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [48]'
-      - '🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [49]'
-      - '🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]'
+      - '🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [38]'
+      - '🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [39]'
+      - '🇺🇸 US | 🔒 VLESS | @NamiraConfigs [40]'
+      - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [42]'
+      - '🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [43]'
+      - '🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [44]'
+      - '🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [45]'
+      - '🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [48]'
+      - '🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [49]'
+      - '🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]'
+      - '🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]'
 
   - name: 🌍 Global Media
     type: select
