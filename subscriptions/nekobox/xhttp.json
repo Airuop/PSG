@@ -80,7 +80,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔓 TROJAN | @NamiraConfigs [50]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +91,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔓 TROJAN | @NamiraConfigs [50]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,25 +182,25 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔓 TROJAN | @NamiraConfigs [50]",
-            "type": "trojan",
-            "server": "104.26.5.57",
-            "server_port": 443,
-            "password": "bpb-trojan",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]",
+            "type": "vless",
+            "server": "afshin.daltoonserver.ir",
+            "server_port": 8989,
+            "uuid": "78ba9962-c7cb-441e-80a9-8e808b35ece3",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "kargar001.pages.dev",
+                "server_name": "s6-sms-cdn.ecom-stg.samsung.con",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/tr",
-                "headers": {
-                    "Host": "kargar001.pages.dev"
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "5DVeaUVfUfD6bRT6pMDiRa70i6m1NrNp8tFNS9xf4yo",
+                    "short_id": "bd"
                 }
             }
         }
